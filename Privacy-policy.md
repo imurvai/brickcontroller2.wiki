@@ -1,4 +1,4 @@
-BrickController 2: Privacy policy
+# BrickController 2: Privacy policy
 
 Welcome to the BrickController 2 application for Android and iOS!
 
@@ -14,6 +14,6 @@ If you find any security vulnerability that has been inadvertently caused by me,
 
 Happy playing!
 
-Yours sincerely,
-István Murvai
-imurvaidev@gmail.com
+* Yours sincerely,
+* István Murvai
+* imurvaidev@gmail.com
