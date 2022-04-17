@@ -14,6 +14,6 @@ If you find any security vulnerability that has been inadvertently caused by me,
 
 Happy playing!
 
-* Yours sincerely,
-* István Murvai
-* imurvaidev@gmail.com
+Yours sincerely,
+István Murvai,
+imurvaidev@gmail.com
